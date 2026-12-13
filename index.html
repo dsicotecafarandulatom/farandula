@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>FARANDULA | La Noche Empieza Aquí</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body class="overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed w-full top-0 z-50 bg-surface/60 backdrop-blur-xl border-b border-primary/20 shadow-[0_0_15px_rgba(255,22,240,0.3)] transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md font-black text-primary italic tracking-tighter" href="#">FARANDULA</a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-background/80 hover:text-secondary transition-colors hover:drop-shadow-[0_0_8px_#ffaced]" href="#events">Events</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-background/80 hover:text-secondary transition-colors hover:drop-shadow-[0_0_8px_#ffaced]" href="#gallery">Gallery</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-background/80 hover:text-secondary transition-colors hover:drop-shadow-[0_0_8px_#ffaced]" href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<section class="relative h-screen flex flex-col items-center justify-center text-center px-margin-mobile md:px-margin-desktop overflow-hidden" id="hero">
+<!-- Vídeo de fondo: cambia "video.mp4" por el nombre de tu vídeo -->
+<img class="absolute inset-0 w-full h-full object-cover" src="imagenes/Faranudula logo.jpeg">
+<!-- Capa oscura encima del vídeo para que el texto se lea bien -->
+<div class="absolute inset-0 bg-black/50"></div>
+<div class="relative z-10 flex flex-col items-center transition-all duration-700 opacity-100 translate-y-0">
+<h1 class="font-headline-xl text-headline-xl md:text-[120px] text-primary font-black italic tracking-tighter neon-text-pink leading-none mb-4">
+                FARANDULA
+            </h1>
+<p class="font-headline-md text-headline-md text-secondary tracking-widest mb-12 opacity-90">
+                La noche empieza aquí
+            </p>
+<a class="inline-block bg-primary-container text-on-primary-container px-12 py-5 rounded-full font-headline-md text-headline-md uppercase tracking-widest transition-all duration-300 animate-pulse-glow hover:brightness-125" href="#events">
+                Descubre más
+            </a>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 animate-bounce transition-all duration-700 opacity-100 translate-y-0">
+<span class="material-symbols-outlined text-primary text-4xl">expand_more</span>
+</div>
+</section>
+
+<!-- Upcoming Events -->
+<section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop" id="events">
+<div class="max-w-container-max mx-auto transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary uppercase italic mb-2">ALGUNOS EVENTOS</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Las noches latinas más candentes de Tomelloso.</p>
+</div>
+<div class="h-px bg-gradient-to-r from-primary to-transparent flex-grow md:mx-12 hidden md:block"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="glass-card p-6 flex flex-col h-full group">
+<div class="relative overflow-hidden mb-6 aspect-video">
+<video class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A high-energy nightclub dance floor with a crowd of people under intense magenta and cyan neon lights. The atmosphere is electric with light beams cutting through the haze. Modern Latin nightclub vibe with high-end production value and vibrant energy." autoplay muted loop playsinline src="imagenes/evento 1 video.mp4"></video>
+<div class="absolute top-4 left-4 bg-primary text-on-primary-container px-3 py-1 font-label-md text-label-md">31 DIC </div>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Año Nuevo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">headphones</span> DJ LASED
+                    </p>
+</div>
+<!-- Card 2 -->
+<div class="glass-card p-6 flex flex-col h-full group">
+<div class="relative overflow-hidden mb-6 aspect-video">
+<video class="w-full h-full object-cover object-[50%_20%] ..." autoplay muted loop playsinline src="imagenes/evento 2.mp4"></video>
+<div class="absolute top-4 left-4 bg-primary text-on-primary-container px-3 py-1 font-label-md text-label-md">11 OCT</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Dia De La Hispanidad</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">headphones</span> EL SAMKAR
+                    </p>
+</div>
+<!-- Card 3 -->
+<div class="glass-card p-6 flex flex-col h-full group">
+<div class="relative overflow-hidden mb-6 aspect-video">
+<video class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A stylish couple dancing salsa in a dimly lit, upscale Latin club. Neon cyan and hot pink spotlights highlight their movement. The background features a luxury bar area with glowing liquor bottles and modern decor. Atmospheric and passionate nightclub scene." autoplay muted loop playsinline  src="imagenes/evento 3.mp4"></video>
+<div class="absolute top-4 left-4 bg-primary text-on-primary-container px-3 py-1 font-label-md text-label-md">06 MAR</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">REGGAETON</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">headphones</span> DJ JUAN MORA, DJ ALONSO
+                    </p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Photo Gallery -->
+<section class="py-24 bg-surface-container-lowest px-margin-mobile md:px-margin-desktop overflow-hidden" id="gallery">
+<div class="max-w-container-max mx-auto transition-all duration-700 opacity-100 translate-y-0">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary uppercase italic mb-16 text-center">Nuestros Momentos</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
+<div class="row-span-2 relative group cursor-pointer overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover" data-alt="Vibrant nightclub interior with neon pink and blue lighting illuminating a modern bar and lounge area. Silhouettes of patrons enjoying drinks. The aesthetic is sleek and futuristic with glass surfaces and glowing linear accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb3lbM5Meu7X9XuzpYK8MjO-braIheooNGo4rf1klYXoGWI6S9mumdGSP3edlKXei8hR2oWnK36XIaj4RlZsoLEMKqmrv6KFKtOYT003LwCeqdyW94nCPtkVP5kfR-Kiz-AUhXi5dfKcltM8CrY56ooVcsf5kRbuxqHO2VEyEzrU9deAJERQXaW-x1WTf96L1iQgwL4A7FabKnRi_WKU0yakIpcORGVDoph_ZOrCbdOW_0-fvzaBIAFlFWl2T5TcpJvxSCn-0805o">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover" data-alt="Extreme close-up of a sparkling exotic cocktail served in a premium glass with neon garnishes. The drink is back-lit by vibrant purple club lights. Drops of condensation on the glass suggest a chilled, refreshing premium drink." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN4HamCnOX0qGdklw6uvinWAuGMVylnrR8Offa09OmuNXG_Y6E6UuzLEoJPYcysJ9OrYajMdZ0xOSgqEptH2jMEslY0AknIFTXZMv73KaA2dXFC8fFSI0tEsjiBQRJYqTo6rVb2VtYES78dYn8ifwWjX3ogMm7olODRCo02EYk2nRSJbZMbehfB7i__oMgYvQry0_z5Iuxrx5-JDt18Fr4Tp8sVDNSq53hA8MSYCE_94xzmccqBqKLKbLx-5TUxGor75JwhMDyEKo">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="row-span-2 col-span-2 relative group cursor-pointer overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover" data-alt="Wide shot of a crowded, high-end Latin nightclub stage with a performer under dramatic laser light show. Fog fills the air, catching the beams of pink and blue light. The audience is visible as energetic silhouettes in the foreground, creating a cinematic concert atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEQkf64wgtS146XoiTKWP80J9ip9fMTx4OaPoXzuNp986rPnUI0uj1CdysBfYcsYTMEJ4vfxs51VcwNAx7o8Eb4ctiPKTd_zbM26HRgVLq-MZubbQRJS-5NhXbEp9us37SLtk6BEaEnIf3Txcd4lfgoQZyP50Dj8vGbJ9QAamfwZ2WRHL3SFAqcIyPqp56jGO1O4-FckuhXdGX1NVdh-TrMwZeqzo6NfAyRskkr6GAQ27snK4HE9IyqstBxvqCZHepy8h7EsueC2I">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover" data-alt="A candid, joyful shot of a group of stylish friends laughing and raising their glasses for a toast in a VIP booth. The lighting is warm and celebratory, with colorful nightclub reflections in the background. High-fashion nightlife attire and exclusive vibes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_g_zJSP2Imc_MuhpVgexCak2CxeWxtUVyF09uDWQyxkGACm0j-GMENia7WH9jmILtFEaBTyqT1dgF_tSD5S2BQ1KROEfTd3SrYekETIGxTwsn2QRpmuQISri6Y-72-sM-u-prpUbH8CzDhY_7Pv8YxklCuW1HG7mumZOTMpAM0UIysFE6zJguZZ5hkhHKYu6DuX9tQSfihpUO1m-X-Ih_2UHExcT8sgy59BwhDvDK4EIbBVBzqpdzJCerBGRm6Rbx9FzJoLg54j4">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Instagram Feed -->
+<section class="py-24 bg-surface px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex justify-between items-center mb-12">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">photo_camera</span>
+<h2 class="font-headline-md text-headline-md text-on-surface uppercase tracking-wider">@farandulaclub</h2>
+</div>
+<button class="border border-primary text-primary px-6 py-2 font-label-md text-label-md uppercase hover:bg-primary hover:text-on-primary transition-colors">Follow</button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="aspect-square bg-surface-container-high overflow-hidden group relative">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="A trendy Instagram post style image of a glowing neon sign in a nightclub that says 'Baila Conmigo' in cursive pink letters. The surrounding wall is dark brick, and the glow reflects off a nearby leather booth. Moody and stylish social media aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ1W4FxJXaPsG9mt_Zre_KoQ_DHYNCyMSsbQGb92wQlLMLJrwL5ecn7BS-qJK0iAI8JsqUpj7Er2s0FVI7Yi9CKAH1lG0j6emIaJLk0Fgqn2QuuQWpoKLDaGL6YleQ8AUj2yXlqRfUqqsisnX2hB2QiRs-aCh91Ckro00GEZBKmjdVb4nCz9DLh0JLRAUbhIH3Clq94aMpWi8ZM63PbvMvTlRhNkJLkHGz_nTnwizgmPcX5gMs4hv9j59NjQPMJzfTttQJR4ypPmI">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+<span class="material-symbols-outlined text-white">favorite</span>
+<span class="material-symbols-outlined text-white">chat_bubble</span>
+</div>
+</div>
+<div class="aspect-square bg-surface-container-high overflow-hidden group relative">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="A premium bottle of champagne being served with a sparking firework fountain in a dark VIP nightclub setting. The sparks illuminate the excited faces of nearby club-goers and the luxurious velvet surroundings. High-end social media content capturing a celebration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFwfanaT_OhQa9VlQkA75GwvfnN2bRdtK0cTDkOGAv1HBVYQURuPlHqxWIGQUGGnAGh41vyr4jIehKpToPDnXM7ty8OgT8LjALthrcWsGIkLUIub0jYke7JkhG26_DCZ0g36-akLaEHiukNVbXVHk4jAbGAVNbYd-CfemJYKHf9t-GKkNevdZQxBBkrPvP4jPe9PAT-Z4PG586s9Soevx4K7rkRJJhia8AAmsZ499H7Y_xWHfRxhOwJuq0-pMNlr7mCIDLXBZbdP8">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+<span class="material-symbols-outlined text-white">favorite</span>
+<span class="material-symbols-outlined text-white">chat_bubble</span>
+</div>
+</div>
+<div class="aspect-square bg-surface-container-high overflow-hidden group relative">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="A group of energetic dancers mid-move on a vibrant Latin nightclub floor, their clothes caught in the motion blur of colorful stage lights. The atmosphere is joyful and rhythmic. A high-quality social media snapshot of live entertainment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv2nHGrNpR2rt1sd6U3tSB2uPNMFiBYyxGnQvC4ntQJwo-1q1QwLGM9w6IAoYfrlMdNbnPGAbSMEPlUgcbVEcC9bo4aqDfbBjNTYLv0C0gdXqEpFkqn5SCdZh8XCcwe6sVBCNSZOa4BDOl2isBsO4RQM7iZW0CuwwfCrkECXAR9zxrf_8uFm35c6QnuPpZBVsNa0OY-A_crTG2Dc7wI6WVXzWvRLpmBBjzY08q-UIjkwSMkX0yJSlGt935FiPAaRiHa_qVureD_YA">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+<span class="material-symbols-outlined text-white">favorite</span>
+<span class="material-symbols-outlined text-white">chat_bubble</span>
+</div>
+</div>
+<div class="aspect-square bg-surface-container-high overflow-hidden group relative">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="Abstract shot of vibrant neon light patterns reflecting on a wet pavement outside a stylish nightclub entrance. The colors are deep blues, purples, and pinks. Minimalist yet evocative of high-octane city nightlife and exclusivity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDZe8OI10ewXmUR4EeRDeQF6WawMzSBU5z6lOJurWJMT_MJ2V_GWvWa4Yjt45Yti8iRXJ42t36OtaruUjnlZPe-mYHjNNOzxzlbeXks83FeIh6kMQ09_DvuUIVefxZA25ZbkbnoFPj5zDwD2_AHy0fhLfi1sYU0gt86kxu9hT4iQQxLRcSBUEM3v0rwvpMOIJfNf3W6TZoLJUkJqcLPYrvTN17lZHCi8THr_de-s6_EBv4RyATGDndmmWhZpL3yOq-pDjS9NZdY6Y">
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+<span class="material-symbols-outlined text-white">favorite</span>
+<span class="material-symbols-outlined text-white">chat_bubble</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section class="py-24 bg-surface-container-lowest px-margin-mobile md:px-margin-desktop" id="contact">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center transition-all duration-700 opacity-100 translate-y-0">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary uppercase italic mb-8">Ubicación</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary pt-1">location_on</span>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-1">Farandula District</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Calle 85 #11-55, Zona Rosa<br>Bogotá, Colombia</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary pt-1">schedule</span>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-1">Horarios</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Lunes - Miércoles: Cerrado<br>Jueves - Domingo: 9:00 PM - 4:00 AM</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary pt-1">mail</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface-variant">info@farandulaclub.com<br>+57 312 000 0000</p>
+</div>
+</div>
+</div>
+</div>
+<div class="aspect-square md:aspect-video rounded-2xl overflow-hidden glass-card relative">
+<div class="w-full h-full bg-surface-container-high flex items-center justify-center grayscale opacity-60">
+<img class="w-full h-full object-cover" data-alt="A dark-themed stylized map view of Bogota city streets showing the 'Zona Rosa' nightlife district. The map features minimal gray lines and subtle neon dots marking points of interest, focusing on the sophisticated urban layout and central location of the nightclub." data-location="Bogota, Colombia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf8Anrh3QbTAAbjh6mttaQPnESuKKmjjRTp6L2BLyP812_aqhTnVYaFolT5dyhvf9P_VbxwMntzDcg5dEStxhDGtUCgjPo1Kaw-wcGDJQP7fw0NfwY-7utqiJYyLJ8YS4s5ONmHH_6KDzDC-ccTN-EyOnVqhqBeBzB1ChtI29umhZF8-3TtoLwUPkE_MJbo5eaxcWOckQxOA6zhZ_E8RBz-JAXQeZgY8G37afXfWaSYhTZOmGy0WBWLX5KHoClP5ufr63xBetwYdQ">
+</div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-primary p-3 rounded-full animate-pulse">
+<div class="w-4 h-4 bg-white rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="w-full relative overflow-hidden bg-surface-container-lowest border-t border-secondary/20 transition-opacity duration-200">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-margin-desktop py-20 max-w-container-max mx-auto">
+<div class="space-y-6">
+<span class="font-headline-lg text-headline-lg font-black text-primary">FARANDULA</span>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">The ultimate destination for premium Latin nightlife. Experience the rhythm, the lights, and the pulse of the city.</p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<h5 class="font-label-md text-label-md text-primary uppercase">Explore</h5>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#events">Events</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#gallery">Gallery</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-secondary font-bold" href="#vip">VIP</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#music">Music</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label-md text-label-md text-primary uppercase">Support</h5>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Careers</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Media Kit</a>
+</div>
+</div>
+<div class="flex flex-col gap-6 items-end">
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-primary/40 flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-primary/40 flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">music_note</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-primary/40 flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span>
+</a>
+</div>
+<p class="text-right font-label-sm text-label-sm text-on-surface-variant/60">© 2024 FARANDULA NIGHTCLUB. ALL NIGHTS RESERVED.</p>
+</div>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
